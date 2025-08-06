@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Visualizar JSON</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f0f0f0;
+    }
+    pre {
+      background: #222;
+      color: #0f0;
+      padding: 15px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>JSON carregado e formatado</h1>
+  <pre id="jsonDisplay">Carregando JSON...</pre>
+
+  <script>
+    // Aqui você pode colocar seu JSON diretamente
+    const meuJSON = {
+      "nome": "Exemplo",
+      "idade": 25,
+      "hobbies": ["jogar", "ler", "programar"],
+      "ativo": true
+    };
+
+    // Exibe o JSON formatado no <pre>
+    document.getElementById('jsonDisplay').textContent = JSON.stringify(meuJSON, null, 2);
+  </script>
+</body>
+</html>
